@@ -25,6 +25,27 @@
         "https://raw.githubusercontent.com/x3Michels/MYTHOS-STUDIOS-MODPACKS/main/assets/deather/fondo-1.png"
       ],
       "info": "Minecraft 1.21.11 · Fabric"
+    },
+    {
+      "id": "deather-modrinth",
+      "name": "Deather Modpack Modrinth",
+      "version": "1.0",
+      "url": "https://github.com/x3Michels/MYTHOS-STUDIOS-MODPACKS/releases/download/1.0.0/Deather.1.0.mrpack",
+      "sha512": "bcf14e9e8942104cade9baf3b72ca0efc4d1fd9a8ddc10f70d69fa8716c13cc54a5bbfae68d258b8a012ed0094b57c044c427c4175a1bab3745c63091030c20c"
+    },
+    {
+      "id": "deather-curseforge",
+      "name": "Deather Modpack CurseForge",
+      "version": "1.0",
+      "url": "https://github.com/x3Michels/MYTHOS-STUDIOS-MODPACKS/releases/download/1.0.0/Deather-CF.1.0.zip",
+      "sha512": "2d72f854516b38ed694407b7d194520ae06367f59c9739920af5aee0a49dd237e321fd85b3f62c810f8c711beddff475bc9c345e08f8b7a896cf4cbd94be1765"
+    },
+    {
+      "id": "mythos-modrinth",
+      "name": "Mythos Modpack Modrinth",
+      "version": "1.0.1",
+      "url": "https://github.com/x3Michels/MYTHOS-STUDIOS-MODPACKS/releases/download/1.0.0/Mythos.1.0.1.mrpack",
+      "sha512": "ae0cd94db364f3986b6874f276c67aa587c50b083fe12a1159bf381a7b32903f466be5e742274f59272aa2c86fcdae64e412ad27215de0869a8e0141aea905d5"
     }
   ]
 }
